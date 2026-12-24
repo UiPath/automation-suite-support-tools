@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM golang:1.24 as builder
+FROM golang:1.26.12 as builder
 
 # Build arguments for cross-compilation
 ARG TARGETOS=linux
